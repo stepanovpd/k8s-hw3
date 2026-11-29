@@ -1,6 +1,0 @@
-architecture: standalone
-
-auth:
-  username: postgres
-  database: userdb
-  existingSecret: postgres-credentials
